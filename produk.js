@@ -32,7 +32,7 @@ window.PRODUK = [
     id: 'banana-cake', nama: 'Banana Cake Bantarwuni', kategori: 'Kue', harga: 35000, stok: 20,
     deskripsi: 'Bolu pisang lembut dan manis, favorit untuk camilan sehari-hari maupun hantaran.',
     varian: [], 
-    gambar: ['https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1EkfEoHwASrIm-Ffacq6OOJ3q3ibc7cq7HbPaCpHtfvyEpfYyy44ua_rBLpy5kUOLDB5EOYJwHO6BM-Jz-FyHRrYpmgNPGsWx-aIkpy9Vpq3AVb6Z3SxTqGEOh7X-5ydS57jQoo5iYFNAmTrtkQLmwGgGwHRmmrGct9YzVepsaRhgGaHAsJU2xDycabXU/s320/banana%20cake%20qa%20snack.jpg']
+    gambar: ['https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1EkfEoHwASrIm-Ffacq6OOJ3q3ibc7cq7HbPaCpHtfvyEpfYyy44ua_rBLpy5kUOLDB5EOYJwHO6BM-Jz-FyHRrYpmgNPGsWx-aIkpy9Vpq3AVb6Z3SxTqGEOh7X-5ydS57jQoo5iYFNAmTrtkQLmwGgGwHRmmrGct9YzVepsaRhgGaHAsJU2xDycabXU/s2048/banana%20cake%20qa%20snack.jpg']
   },
   {
     id: 'ayam-bakar-rujak', nama: 'Ayam Bakar Bumbu Rujak', kategori: 'Lauk', harga: 85000, label: 'Terlaris', stok: 20,
