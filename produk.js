@@ -37,7 +37,7 @@ window.PRODUK = [
     id: 'ayam-bakar-rujak', nama: 'Ayam Bakar Bumbu Rujak', kategori: 'Lauk', harga: 85000, label: 'Terlaris', stok: 20,
     deskripsi: 'Ayam bakar bumbu rujak khas QA Snack — pedas, manis, gurih, bumbunya meresap sampai ke dalam daging.',
     varian: [],
-    gambar: ['https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmO19Uk-Q_px_SIqxn7dD6cxpobBEvEpxhDOtcWfzT26dIXapiP3iJbdlVrPXHwd8VHneoLZXd-HT-YLtQ2fSsxsvreAkE7Ihgjn-1XoQrxuvFjh7ICCjJzZHBMrmwrH3S7CVZ4ErnKBECBz5Jb6qGbCE-3Z7ikVW1bMMnePzBM5LrpK8Hz88jaNWwY4/w500/media-generation-ayam-bakar-qa-snack-poster-wa.jpg.webp']
+    gambar: ['https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjACORhiDQgD1yOvVM200Rgcr8vmoJIcAAnMj4GEyg9Tf4kAyOuk9OrhAWVP4JacwpoZeFA6CcuhLAMGq3MHEhVKC8ZmhV322T5aCEMXKyUgPpzxh7iyeLiGp8YLCyGy448W0OWdlK2p2YZs-zfVvWTkQ9gwySUpqPgFjA7jMb_4MbtGqdYTZMWrZKnpCcl/s320/Ayam%20bakar%20bumbu%20rujak.webp']
   },
   {
     id: 'prol-tape', nama: 'Prol Tape Bantarwuni', kategori: 'Kue', harga: 40000, label: 'Terlaris', stok: 20,
